@@ -10,5 +10,5 @@ Note that "..." represents the consecutive values in between.
 **Example**
 
 n = 5
-
+ 
 Print the string 12345.
